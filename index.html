@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ange Noubissie | UX/UI and Product Designer</title>
+<meta name="description" content="Portfolio of Ange Noubissie, UX/UI and product designer in Würzburg: AnyStyle, VulnaCurae, Xafpay, ingl and SmartAfriSolution.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ange Noubissie | UX/UI and Product Designer">
+<meta property="og:description" content="Case studies in healthcare, finance, e-commerce, education and industry.">
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link href="https://fonts.bunny.net/css?family=schibsted-grotesk:400,500,700,800&amp;display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131214);--ink:light-dark(#17130f,#f4f1ec);--soft:light-dark(#5b544c,#b5aea5);--line:light-dark(#e2ddd6,#35322f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,figure{margin:0}
+h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,56px)}h2{font-size:clamp(34px,4.6vw,56px)}
+h3{font-size:clamp(19px,1.7vw,23px);font-weight:700;line-height:1.25;text-wrap:balance}
+p{max-width:62ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.2em}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:6px}
+.band{padding:clamp(48px,6.5vw,104px) max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+.phone{border-radius:clamp(16px,1.9vw,26px);border:clamp(4px,.45vw,6px) solid #100e0d;background:#fff;overflow:hidden}
+.phone img,.sheet img{width:100%;aspect-ratio:520/1130;object-fit:fill}.phone[data-tip] img{object-fit:cover;object-position:top}
+.shot{border-radius:clamp(8px,1vw,14px);overflow:hidden}
+.shot img{width:100%}
+figcaption b{font-weight:700}
+.sheet{background:#fff;border-radius:clamp(10px,1.2vw,16px);padding:clamp(4px,.45vw,6px)}
+figcaption{margin-top:12px;font-size:15px;line-height:1.45}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+
+header{padding:20px max(5vw,16px) clamp(24px,3vw,40px)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;margin-bottom:clamp(28px,4.5vw,64px)}
+nav b{margin-inline-end:auto;font-weight:800}
+@media(max-width:480px){nav{font-size:16px;column-gap:16px}}
+nav a{padding:10px 0;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 5vw;align-items:end}
+.intro p{color:var(--soft)}
+.wall{display:grid;grid-template-columns:1.7fr repeat(4,1fr);height:clamp(340px,50vh,520px)}
+.wall a{position:relative;overflow:hidden;padding:18px clamp(14px,1.6vw,24px);text-decoration:none;display:block}
+.wall strong{display:block;font-size:clamp(18px,1.6vw,23px);line-height:1.15;font-weight:800}
+.wall span{display:block;font-size:14px;line-height:1.35;margin-top:4px}
+.wall .phone{position:absolute;left:14%;right:14%;top:112px;border-radius:22px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.wall a:hover .phone{transform:translateY(-14px)}
+.wall .pic{position:absolute;inset:auto 0 0;width:100%;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.wall a:hover .pic{transform:scale(1.04)}
+.wall .tee{height:calc(100% - 34px);object-fit:cover}
+.wall .c-any::after{content:"";position:absolute;inset:0;background:linear-gradient(#cb381c 19%,#cb381c00 40%);pointer-events:none}
+.wall .c-any strong,.wall .c-any span{position:relative;z-index:1}
+.wall .orb{height:calc(100% - 96px);object-fit:cover}
+.c-any{background:#cb381c;color:#fff}.c-vul{background:#c1df12;color:#17190a}.c-xaf{background:#0c5bd0;color:#fff}.c-ing{background:#111821;color:#f3f1f5}.c-sas{background:#dcd2ff;color:#24125f}
+@media(max-width:900px){.intro{grid-template-columns:1fr}.wall{grid-template-columns:1fr 1fr;height:auto}.wall a{height:250px}.wall .c-any{grid-column:1/-1;height:min(88vw,460px)}.wall .phone{left:18%;right:18%;top:104px}.wall .orb{height:160px}}
+@media(min-width:481px) and (max-width:900px){.wall a.c-any{height:380px}.wall .tee{left:auto;right:0;width:auto;height:100%}.wall .c-any::after{background:linear-gradient(90deg,#cb381c 50%,#cb381c00 70%)}.wall a{height:330px}.wall .orb{height:270px;object-fit:contain;object-position:right bottom}.wall .phone{left:24%;right:24%;top:96px}}
+.seek{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center}.seek p{color:var(--ink);font-weight:700;font-size:clamp(18px,1.5vw,21px);margin-inline-end:10px}
+.seek button,.seek a{font:inherit;font-weight:700;min-height:44px;padding:0 20px;border-radius:99px;border:2px solid var(--ink);display:inline-flex;align-items:center;text-decoration:none;cursor:pointer;background:none;color:var(--ink)}.seek button{background:var(--ink);color:var(--bg)}
+.nb{white-space:nowrap}
+@media(max-width:620px){.seek{gap:12px 10px}.seek button,.seek a{padding:0 16px}.seek p{width:100%;margin:0}}
+@media(max-width:480px){.wall .tee{transform:translateY(26px)}}
+
+
+.head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px 5vw;align-items:end;margin-bottom:clamp(28px,4vw,56px)}
+.head p{font-size:clamp(18px,1.6vw,21px);line-height:1.45;margin-top:16px;max-width:46ch}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;font-size:15px;line-height:1.45}
+.facts dt{font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,4.5vw,72px) clamp(24px,4vw,64px);margin-top:clamp(36px,5vw,72px)}
+.two h3+p,.txt h3+p{margin-top:8px}
+.two .shot{margin-bottom:18px}
+.mid{align-items:center}
+.lead{font-size:clamp(23px,2.7vw,36px);line-height:1.25;font-weight:700;letter-spacing:-.01em;max-width:30em;margin-bottom:clamp(28px,4vw,56px);text-wrap:balance}
+.wide{margin-top:24px}
+@media(min-width:761px){.wider{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}
+.calc{border-radius:16px}
+.big h3{font-size:clamp(24px,2.9vw,38px);line-height:1.15;letter-spacing:-.01em}
+.big h3+p{margin-top:14px;font-size:18px}
+@media(max-width:760px){.head,.two{grid-template-columns:1fr}}
+.facts a{display:inline-block;padding:10px 0;margin:-10px 0}
+
+
+.evo{display:grid;grid-template-columns:minmax(0,1.45fr) repeat(3,minmax(0,1fr));gap:28px clamp(14px,2.6vw,38px);align-items:center;margin-bottom:clamp(48px,6.5vw,96px)}
+@media(max-width:1000px){.evo{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}.evo .big{grid-column:1/-1}}
+.pain{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr) minmax(0,.9fr);gap:32px clamp(20px,3.4vw,52px);align-items:center;margin-bottom:clamp(40px,6vw,88px)}
+.pain .phone{width:100%}
+.pain label{display:block;font-weight:700;margin:28px 0 6px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;max-width:420px;height:44px;background:none;margin:0;cursor:pointer;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:#17190a}
+input[type=range]::-moz-range-track{height:10px;border-radius:9px;background:#17190a}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;border-radius:50%;background:#2a10c9;border:4px solid #fff;margin-top:-11px}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#2a10c9;border:4px solid #fff}
+.row{display:grid;gap:clamp(16px,2.6vw,40px);grid-template-columns:repeat(4,minmax(0,1fr))}
+.mix{display:grid;grid-template-columns:repeat(3,minmax(0,280px));gap:32px 24px;justify-content:space-between;align-items:start}
+.test{margin-top:clamp(40px,5vw,72px)}.stack3{display:grid;gap:28px}
+.mix figcaption b{display:block;font-size:17px}.mix figcaption span{display:block;margin-top:2px}
+@media(max-width:760px){.pain{grid-template-columns:1fr 1fr;gap:28px 16px}.pain .big{grid-column:1/-1}.evo{gap:20px 10px}.mix{grid-template-columns:1fr 1fr;gap:28px 16px}.mix figure:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}.evo figcaption{font-size:14px}}
+@media(max-width:480px){.evo .phone,.mix .phone{border-radius:14px;border-width:3px}}
+
+
+.xa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px clamp(24px,6vw,96px);align-items:center}
+.pair{display:grid;align-items:start;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,28px)}
+.xb{margin-top:clamp(44px,6vw,96px);grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.pair.tri{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.8vw,24px)}
+@media(max-width:760px){.xa,.xb{grid-template-columns:1fr}.xb .stack3{order:-1}}
+
+
+.sas-try{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.9fr) minmax(0,.9fr);gap:32px clamp(20px,3.4vw,52px);align-items:center;margin-top:clamp(44px,6vw,96px)}
+.seg{display:inline-flex;gap:4px;padding:4px;border-radius:99px;background:#24125f;margin-top:24px}
+.seg button{font:inherit;font-weight:700;border:0;border-radius:99px;min-height:44px;padding:0 20px;background:none;color:#fff;cursor:pointer}
+.seg button[aria-pressed=true]{background:#dcd2ff;color:#24125f}
+.paper{background:#fff;border-radius:14px;padding:clamp(8px,1.2vw,18px)}
+@media(max-width:760px){.sas-try{grid-template-columns:1fr 1fr;gap:28px 16px}.sas-try .big{grid-column:1/-1}}
+
+
+.win{border-top:1px solid #ffffff3d;border-bottom:1px solid #ffffff3d;padding:clamp(20px,2.6vw,34px) 0;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px 5vw;align-items:center;margin-top:clamp(36px,5vw,72px)}
+.win b{font-size:clamp(22px,2.4vw,32px);line-height:1.15;font-weight:800;color:#ff5a68;text-wrap:balance}
+@media(max-width:760px){.win{grid-template-columns:1fr}}
+
+
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(20px,2.6vw,36px);margin-top:clamp(28px,4vw,52px)}
+.more .shot img{aspect-ratio:16/10;object-fit:cover;object-position:top}
+.more .shot{border:1px solid var(--line);margin-bottom:16px}
+.more p{color:var(--soft);margin-top:6px}
+
+@media(max-width:760px){.more{grid-template-columns:1fr}}
+
+
+#about{border-top:1px solid var(--line)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px 5vw}
+.about p+p{margin-top:16px}
+.about dl{margin-top:32px;font-size:16px;gap:10px 24px}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+#contact{background:#17130f;color:#fff}
+.mail{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:24px}
+.mail a.big{padding:7px 0;font-size:clamp(20px,2.6vw,32px);font-weight:700;overflow-wrap:anywhere}
+.mail button,.mail .btn{font:inherit;font-weight:700;min-height:44px;padding:0 20px;border-radius:99px;border:2px solid #fff;background:none;color:#fff;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.mail button:hover,.mail .btn:hover{background:#fff;color:#17130f}
+dialog{border:0;padding:0;background:none;max-width:none;max-height:none;width:100%;height:100%;overflow:auto}
+dialog::backdrop{background:#0d0b0aeb}
+dialog div{min-height:100%;width:max-content;min-width:100%;display:grid;place-items:center;padding:72px 16px 24px}
+dialog iframe{width:min(900px,calc(100vw - 24px));height:calc(100vh - 92px);height:calc(100dvh - 92px);border:0;border-radius:12px;background:#fff;color-scheme:light}
+dialog img{max-width:none;border-radius:12px}
+dialog button{position:fixed;top:12px;right:16px;font:inherit;font-weight:700;min-height:44px;padding:0 20px;border-radius:99px;border:0;background:#fff;color:#17130f;cursor:pointer}
+[data-zoom]{cursor:zoom-in}
+[data-tip]{position:relative}[data-tip]::after{content:attr(data-tip);position:absolute;right:10px;bottom:10px;background:#17130f;color:#fff;font:700 14px/1 "Schibsted Grotesk",system-ui,sans-serif;padding:9px 13px;border-radius:99px;pointer-events:none}
+
+.lang{display:flex;gap:2px;padding:0;border-radius:99px;border:1px solid var(--line)}
+.lang button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:99px;min-width:44px;min-height:44px;padding:0 10px;background:none;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:600px){nav{row-gap:6px}nav b{width:calc(100% - 130px)}nav .lang{order:-1}nav b{order:-2}}
+@media(max-width:480px){.evo .sheet{padding:3px}}
+@media(max-width:360px){.wall strong{font-size:16px}}
+[data-tip]::after{box-shadow:0 0 0 1px #ffffff47}
+@media(min-width:761px){.more{grid-template-columns:repeat(6,minmax(0,1fr))}#more article{grid-column:span 2}#more article:nth-child(-n+2){grid-column:span 3}}
+#more p a{color:var(--ink)}
+#cvpdf{position:fixed;top:12px;left:16px;font-weight:700;min-height:44px;padding:0 20px;border-radius:99px;background:#fff;color:#17130f;display:inline-flex;align-items:center;text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="in">
+    <nav aria-label="Main" data-a="aria-label:118"><b>Ange Noubissie</b><a href="#work" data-t="0">Work</a><a href="#about" data-t="1">About</a><a href="#contact" data-t="2">Contact</a><div class="lang" role="group" aria-label="Language" data-a="aria-label:119"><button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-lang="de" aria-pressed="false" aria-label="Deutsch">DE</button></div></nav>
+    <div class="intro">
+      <h1 data-t="3">UX/UI and product designer who also codes</h1>
+      <p data-t="4">I’ve been designing apps and web platforms since 2020, for healthcare, finance, <span class="nb">e-commerce</span>, education and industry. I live in Würzburg, Germany.</p>
+      <div class="seek"><p data-t="5">I’m looking for my next role in UX/UI or product design.</p><button type="button" data-cv data-t="6">View CV</button><a href="#contact" data-t="7">Contact me</a></div>
+    </div>
+  </div>
+</header>
+<div class="wall" id="work">
+  <a class="c-any" href="#anystyle"><strong>AnyStyle</strong><span data-t="8">Print on demand<br>Product designer</span><img width="600" height="600" class="pic tee" src="img/any-tee.jpg" alt=""></a>
+  <a class="c-vul" href="#vulnacurae"><strong>VulnaCurae</strong><span data-t="9">Wound care app<br>Redesign, user tests</span><div class="phone"><img width="480" height="1045" src="img/pain1.jpg" alt=""></div></a>
+  <a class="c-xaf" href="#xafpay"><strong>Xafpay</strong><span data-t="10">Money transfer app<br>Lead designer</span><div class="phone"><img width="560" height="1219" src="img/xaf-home.jpg" alt=""></div></a>
+  <a class="c-sas" href="#smartafrisolution"><strong>SmartAfriSolution</strong><span data-t="11">Home alarm app<br>Redesign</span><div class="phone"><img width="560" height="1217" src="img/sas-home.jpg" alt=""></div></a>
+  <a class="c-ing" href="#ingl"><strong>ingl</strong><span data-t="12">Web3 platform<br>Hackathon winner</span><img width="570" height="550" class="pic orb" src="img/ingl-orb.jpg" alt=""></a>
+</div>
+
+<main>
+<section class="band c-any" id="anystyle"><div class="in">
+  <div class="head">
+    <div><h2>AnyStyle</h2><p data-t="13">A print-on-demand platform for designers in Cameroon. They upload a design, set their own price and can order as little as one item.</p></div>
+    <dl class="facts"><dt data-t="14">Role</dt><dd data-t="15">Product designer</dd><dt data-t="16">Scope</dt><dd data-t="17">Homepage, design studio and checkout</dd><dt data-t="18">Year</dt><dd>2026</dd><dt data-t="19">Site</dt><dd><a href="https://www.anystyle.space/?preview=alpha_2026_12">anystyle.space</a></dd></dl>
+  </div>
+  <p class="lead" data-t="20">If a client wants ten t-shirts and the printer’s minimum is fifty, a designer has to turn the job down or pay for stock that may never sell. AnyStyle has no minimum order.</p>
+  <figure class="shot"><img width="1920" height="949" loading="lazy" src="img/any-studio.jpg" alt="AnyStyle studio: a white t-shirt with a selected logo inside a dashed print area, with colour, print side, size and price controls beside it" data-a="alt:120"></figure>
+  <div class="txt wide"><h3 data-t="21">Design studio</h3><p data-t="22">I put colour, print side, size and price in one panel next to the t-shirt. The order total is always visible, and the button for printing on the back already shows the extra cost.</p></div>
+  <div class="two">
+    <div><figure class="shot" data-tip="See full page" data-a="data-tip:121"><img width="1374" height="790" loading="lazy" data-full="img/full-any.jpg" src="img/any-hero.jpg" alt="AnyStyle homepage with two buttons: Start selling, and I just want a personalised item" data-a="alt:122"></figure><h3 data-t="23">Homepage</h3><p data-t="24">The main audience is resellers, so “Start selling” comes first. People who only want one personalised item have their own button.</p></div>
+    <div><figure class="shot calc"><img width="1061" height="482" loading="lazy" src="img/any-calc.jpg" alt="Earnings calculator with product, selling price and monthly sales, showing an estimated margin of 16,500 FCFA" data-a="alt:123"></figure><h3 data-t="25">Earnings calculator</h3><p data-t="26">Resellers mainly want to know what they’ll earn. They can work it out here with the real catalogue prices, before they sign up.</p></div>
+  </div>
+  <div class="two mid wider">
+    <figure class="shot"><img width="1424" height="860" loading="lazy" src="img/any-check.jpg" alt="Order review, step three of four, with items, the reseller's brand, delivery address and total. Recipient hidden." data-a="alt:124"></figure>
+    <div class="txt"><h3 data-t="27">Order review</h3><p data-t="28">Parcels are sent under the reseller’s own brand. That’s why the brand is part of the order review, where it can still be changed before payment.</p></div>
+  </div>
+</div></section>
+
+<section class="band c-vul" id="vulnacurae"><div class="in">
+  <div class="head">
+    <div><h2>VulnaCurae</h2><p data-t="29">With this app, patients document their wounds on their own phone. AI helps to measure them.</p></div>
+    <dl class="facts"><dt data-t="30">Role</dt><dd data-t="31">UX/UI design and machine learning intern</dd><dt data-t="32">Company</dt><dd>medespro, Regensburg</dd><dt data-t="33">When</dt><dd data-t="34">Oct 2024 – Mar 2025</dd><dt>Tools</dt><dd>Figma, Dovetail</dd><dt data-t="35">Outcome</dt><dd data-t="36">Design system and flows, handed over to the developers</dd></dl>
+  </div>
+  <div class="evo">
+    <div class="txt big"><h3 data-t="37">Choosing the wound position</h3><p data-t="38">In the first version, patients went through several labelled drawings to say where the wound is. I replaced them with one drawing that they can turn, zoom and tap. There’s also a list to choose from.</p></div>
+    <figure><div class="phone"><img width="520" height="1130" loading="lazy" src="img/vul-old-pos.jpg" alt="First version: drawing of two legs with labels for thigh, back of the knee, lower leg and foot" data-a="alt:125"></div><figcaption><b data-t="39">First version</b></figcaption></figure>
+    <figure><div class="sheet" data-tip="Enlarge" data-a="data-tip:126"><img width="371" height="800" loading="lazy" data-full="img/full-vul-pos.jpg" src="img/vul-sk-pos.jpg" alt="Pencil sketch of the new wound position screen" data-a="alt:127"></div><figcaption><b data-t="40">My sketch</b></figcaption></figure>
+    <figure><div class="phone"><img width="520" height="1161" loading="lazy" src="img/vul-pos.jpg" alt="Redesigned screen with the left knee highlighted on the drawing" data-a="alt:128"></div><figcaption><b>Redesign</b></figcaption></figure>
+  </div>
+  <div class="pain">
+    <div class="txt big">
+      <h3 data-t="41">Pain scale</h3>
+      <p data-t="42">A number from 1 to 10 is hard to judge on its own, so every step also has a face, a colour and a short description. The app is in German.</p>
+      <label for="pain" data-t="43">Move the slider to try it</label>
+      <input type="range" id="pain" min="1" max="10" step="1" value="5" aria-describedby="painout" aria-valuetext="5 of 10: noticeable pain">
+      <p id="painout">5 of 10: noticeable pain</p>
+    </div>
+    <figure><div class="sheet" data-tip="Enlarge" data-a="data-tip:129"><img width="352" height="788" loading="lazy" data-full="img/full-vul-pain.jpg" src="img/vul-sk-pain.jpg" alt="Pencil sketch of the pain scale with a face, a word and a slider" data-a="alt:130"></div><figcaption><b data-t="44">My sketch</b></figcaption></figure>
+    <figure><div class="phone"><img width="480" height="1045" loading="lazy" id="painimg" src="img/pain5.jpg" alt="VulnaCurae pain scale screen at level 5"></div><figcaption><b data-t="45">Final screen</b></figcaption></figure>
+  </div>
+  <div class="mix">
+    <figure><div class="phone"><img width="520" height="1130" loading="lazy" src="img/vul-onb.jpg" alt="Onboarding screen with the companion character Curae" data-a="alt:131"></div><figcaption><b>Onboarding</b><span data-t="46">Curae introduces herself and guides patients through the documentation.</span></figcaption></figure>
+    <figure><div class="phone"><img width="520" height="1132" loading="lazy" src="img/vul-desc.jpg" alt="Screen asking whether there is inflammation, then showing illustrated options" data-a="alt:132"></div><figcaption><b data-t="47">Description</b><span data-t="48">More options appear only when they’re needed. Medical terms can be looked up.</span></figcaption></figure>
+    <figure><div class="phone" data-tip="Enlarge" data-a="data-tip:133"><img width="520" height="1499" loading="lazy" data-full="img/vul-report.jpg" src="img/vul-report.jpg" alt="Finished wound report with position, size and description. Photo blurred." data-a="alt:134"></div><figcaption><b data-t="49">Report</b><span data-t="50">All the answers on one page, which can be saved as a PDF. I blurred the wound photo.</span></figcaption></figure>
+  </div>
+  <div class="txt test"><h3 data-t="51">User tests</h3><p data-t="52">Together with an experienced consultant, I prepared the interviews and ran five moderated remote tests with a Figma prototype. We analysed them in Dovetail. The results are internal, so I don’t show them here.</p></div>
+</div></section>
+
+<section class="band c-xaf" id="xafpay"><div class="in">
+  <div class="head">
+    <div><h2>Xafpay</h2><p data-t="53">A digital wallet for people abroad who send money to their families back home.</p></div>
+    <dl class="facts"><dt data-t="54">Role</dt><dd data-t="55">Lead UI/UX designer, founding team</dd><dt data-t="56">Company</dt><dd data-t="57">GLOM, Cameroon</dd><dt data-t="58">When</dt><dd data-t="59">Feb 2023 – Jan 2024</dd><dt data-t="60">Scope</dt><dd data-t="61">UX strategy, mobile app and brand, using feedback from users</dd><dt>Team</dt><dd data-t="62">Developers and one designer I supervised</dd></dl>
+  </div>
+  <div class="xa">
+    <div class="stack3">
+      <div class="txt"><h3 data-t="63">Two currencies</h3><p data-t="64">People send dollars and their families receive CFA francs, so every transfer shows both amounts.</p></div>
+      <div class="txt"><h3 data-t="65">Fees</h3><p data-t="66">Before confirming, the sender sees the amount, the fee, the exchange rate and what will arrive.</p></div>
+    </div>
+    <div class="pair"><div class="phone"><img width="560" height="1219" loading="lazy" src="img/xaf-home.jpg" alt="Xafpay home screen with a dollar balance, the exchange rate and recent transfers in both currencies" data-a="alt:135"></div><div class="phone"><img width="520" height="1130" loading="lazy" src="img/xaf-sum.jpg" alt="Transfer summary with amount, fees, conversion rate and amount received" data-a="alt:136"></div></div>
+  </div>
+  <div class="xa xb">
+    <div class="pair tri"><div class="phone"><img width="520" height="1131" loading="lazy" src="img/xaf-brand.jpg" alt="Onboarding screen with the Xafpay logo and an illustration of a man filling a piggy bank" data-a="alt:137"></div><div class="phone"><img width="520" height="1132" loading="lazy" src="img/xaf-pay.jpg" alt="Choice of payout method: cash pickup, mobile transfer or bank deposit" data-a="alt:138"></div><div class="phone"><img width="520" height="1133" loading="lazy" src="img/xaf-fail.jpg" alt="Transfer failed screen with amount, details, a button to use the transaction again and the receipt" data-a="alt:139"></div></div>
+    <div class="stack3">
+      <div class="txt"><h3 data-t="67">Logo and colours</h3><p data-t="68">The logo is an X that looks like a person with open arms. I chose blue because it feels reliable, and orange to make it friendlier.</p></div>
+      <div class="txt"><h3 data-t="69">Payout</h3><p data-t="70">The sender chooses how the family gets the money: as cash, by mobile money or into a bank account.</p></div>
+      <div class="txt"><h3 data-t="71">Failed transfers</h3><p data-t="72">If a transfer fails, the details aren’t lost. The sender can use them again for a new transfer or download the receipt.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band c-sas" id="smartafrisolution"><div class="in">
+  <div class="head">
+    <div><h2>SmartAfriSolution</h2><p data-t="73">An app to keep an eye on alarm sensors in several homes.</p></div>
+    <dl class="facts"><dt data-t="74">Role</dt><dd data-t="75">UX/UI design</dd><dt data-t="76">Type</dt><dd data-t="77">Mobile app</dd><dt data-t="78">Scope</dt><dd data-t="79">Sketches, use-case map, design system, final screens</dd></dl>
+  </div>
+  <figure><div class="paper" data-tip="Enlarge" data-a="data-tip:140"><img width="1700" height="545" loading="lazy" data-full="img/full-sas.jpg" src="img/sas-sketch.jpg" alt="Hand-drawn wireframes of six screens: home, home with alarm, new home, home details, new room and sensor list" style="width:100%" data-a="alt:141"></div><figcaption data-t="80">My first sketches. The alarm banner in the second one made it into the final app.</figcaption></figure>
+  <div class="sas-try">
+    <div class="txt big">
+      <h3 data-t="81">When an alarm goes off</h3>
+      <p data-t="82">In the old version, an alarm only turned a small icon red. Now the home screen lists every sensor that was triggered. The colours always come with a label, so nobody has to rely on colour alone.</p>
+      <div class="seg" role="group" aria-label="Home screen state" data-a="aria-label:142"><button type="button" id="b-safe" aria-pressed="true" data-t="83">All safe</button><button type="button" id="b-alarm" aria-pressed="false" data-t="84">Alarm on</button></div>
+    </div>
+    <figure><div class="phone"><img width="560" height="1245" loading="lazy" src="img/sas-old.jpg" alt="First version of the home screen during an alarm: a small red siren icon above photos of rooms" data-a="alt:143"></div><figcaption><b data-t="85">First version, alarm on</b></figcaption></figure>
+    <figure><div class="phone"><img width="560" height="1217" loading="lazy" id="sasimg" src="img/sas-home.jpg" alt="Home screen with all sensors active and a green sensor"></div><figcaption><b>Redesign</b></figcaption></figure>
+  </div>
+  <div class="two mid">
+    <figure><div class="paper"><img width="1700" height="1321" loading="lazy" src="img/sas-map.jpg" alt="Use-case map from user login to homepage, navigation, sensors and rooms" style="width:100%" data-a="alt:144"></div><figcaption data-t="86">Use-case map with the content and actions of each screen.</figcaption></figure>
+    <div><div class="pair" style="max-width:480px;margin-inline:auto"><div class="phone"><img width="560" height="1219" loading="lazy" src="img/sas-nodes.jpg" alt="List of all sensors with coloured states" data-a="alt:145"></div><div class="phone"><img width="560" height="1219" loading="lazy" src="img/sas-detail.jpg" alt="Details of a triggered sensor with its history" data-a="alt:146"></div></div></div>
+  </div>
+</div></section>
+
+<section class="band c-ing" id="ingl"><div class="in">
+  <div class="head">
+    <div><h2>ingl</h2><p data-t="87">A platform where several people can own a Solana validator together. Each NFT is a share and comes with voting rights.</p></div>
+    <dl class="facts"><dt data-t="88">Role</dt><dd data-t="89">Lead UI designer and blockchain developer, founding team</dd><dt data-t="90">Company</dt><dd data-t="91">GLOM, Cameroon</dd><dt data-t="92">When</dt><dd data-t="93">Oct 2021 – Jan 2023</dd><dt>Code</dt><dd data-t="94">Smart contracts in Rust, connected to a React frontend</dd></dl>
+  </div>
+  <figure class="shot" data-tip="See full page" data-a="data-tip:147"><img width="1400" height="850" loading="lazy" data-full="img/full-ingl.jpg" src="img/ingl-land.jpg" alt="ingl landing page: Launch a fractionalized validator equivalently backed by profitable and redeemable NFTs" data-a="alt:148"></figure>
+  <div class="win"><b data-t="95">First place in the DAOs &amp; Governance track of the Solana Sandstorm Hackathon</b><p data-t="96">With the ingl team, January 2023. We also came second in Decentralized Infra and third in NFTxDeFi.</p></div>
+  <div class="two">
+    <div><figure class="shot"><img width="1400" height="874" loading="lazy" src="img/ingl-list.jpg" alt="Grid of validators with search and a Register validator button" data-a="alt:149"></figure><h3 data-t="97">Validator list</h3><p data-t="98">A validator’s account address means little to most people, so I put the name, the image and the key figures first.</p></div>
+    <div><figure class="shot"><img width="1400" height="874" loading="lazy" src="img/ingl-dao.jpg" alt="List of proposals with status, votes and votes required, beside the user's governance power" data-a="alt:150"></figure><h3 data-t="99">Voting</h3><p data-t="100">Each proposal shows its status, the votes so far and how many it needs. Your own voting power is next to the list.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="more"><div class="in">
+  <h2 data-t="101">More projects</h2>
+  <div class="more">
+    <article><figure class="shot" data-tip="See full pages" data-a="data-tip:151"><img width="1200" height="750" loading="lazy" data-full="img/full-devstyle.jpg" src="img/devstyle-home.jpg" alt="DevStyle homepage in French with a man wearing a grey t-shirt that says Will debug for food" data-a="alt:152"></figure><h3>DevStyle</h3><p data-t="102">An online shop with merchandise for developers. I designed it in Figma and built it with Next.js, Node.js and MongoDB. You can visit it at <a href="https://dev-style.com/">dev-style.com</a>.</p></article>
+    <article><figure class="shot" data-tip="See more screens" data-a="data-tip:153"><img width="1200" height="750" loading="lazy" data-full="img/full-exam.jpg" src="img/exam-home.jpg" alt="eXam dashboard with a teacher's recently created tests" data-a="alt:154"></figure><h3>eXam</h3><p data-t="103">A web app for online exams. I designed and built it in 2021 for my first bachelor’s thesis.</p></article>
+    <article><figure class="shot" data-tip="See full page" data-a="data-tip:155"><img width="1054" height="690" loading="lazy" data-full="img/full-summit.jpg" src="img/summit-hero.jpg" alt="Adaa Summit landing page with the next event in Abidjan and further dates in Dakar and Yaoundé" data-a="alt:156"></figure><h3>Adaa Summit</h3><p data-t="104">Landing page for a business event by Adaa for young people, planned in six African cities in 2025.</p></article>
+    <article><figure class="shot" data-tip="See full page" data-a="data-tip:157"><img width="1200" height="776" loading="lazy" data-full="img/full-civ.jpg" src="img/civ-hero.jpg" alt="Champions Ivoire landing page: Boostez vos compétences professionnelles" data-a="alt:158"></figure><h3>Champions Ivoire</h3><p data-t="105">Landing page for an e-learning and jobs platform for young people in Côte d’Ivoire. A project with Adaa.</p></article>
+    <article><figure class="shot" data-tip="See full page" data-a="data-tip:159"><img width="963" height="722" loading="lazy" data-full="img/full-adc.jpg" src="img/adc-hero.jpg" alt="Adaa Certif landing page with course search and three top courses" data-a="alt:160"></figure><h3>Adaa Certif</h3><p data-t="106">Landing page for a provider of professional certifications.</p></article>
+  </div>
+</div></section>
+</main>
+
+<section class="band" id="about"><div class="in about">
+  <h2 data-t="107">About me</h2>
+  <div>
+    <p data-t="108">I come from Cameroon and live in Würzburg. In 2020 I designed the Adaa Learning app and built it in React Native. Since then I’ve often worked as both designer and developer.</p>
+    <p data-t="109">At the moment I design dashboards for industrial data at nebumind (not shown here), and I’m doing a Master’s in Artificial Intelligence. What interests me most is making complex data and AI easier to understand.</p>
+    <dl class="facts"><dt>Design</dt><dd data-t="110">UX/UI, user flows, prototyping, design systems, usability testing, brand design</dd><dt>Tools</dt><dd>Figma, Adobe XD, Dovetail</dd><dt>Code</dt><dd>React, React Native, Next.js, TypeScript, Python</dd><dt data-t="111">Languages</dt><dd data-t="112">English (native), French (fluent), German (C1)</dd></dl>
+  </div>
+</div></section>
+
+<section class="band" id="contact"><div class="in">
+  <h2 data-t="113">Contact</h2>
+  <div class="mail"><a class="big" href="mailto:angelonoubissie@gmail.com">angelonoubissie@gmail.com</a><button type="button" id="copy" data-t="114">Copy email</button><button type="button" data-cv data-t="115">View CV</button><a class="btn" href="https://www.linkedin.com/in/diepe-angelo">LinkedIn</a></div>
+</div></section>
+
+<dialog id="cv" aria-label="CV" data-a="aria-label:161"><div><iframe title="CV of Ange Noubissie" loading="lazy" data-a="title:162"></iframe></div><button type="button" data-t="116">Close</button><a id="cvpdf" href="/cv/Ange_Noubissie_CV.pdf" download>Download PDF</a></dialog>
+<dialog id="zoom" aria-label="Enlarged screen" data-a="aria-label:163"><div><img alt=""></div><button type="button" data-t="117">Close</button></dialog>
+
+<script type="application/json" id="de">["Projekte", "Über mich", "Kontakt", "UX/UI &amp; Product Designer, der auch entwickelt", "Seit 2020 gestalte ich Apps und Webplattformen, unter anderem für Gesundheit, Finanzen, \u003cspan class=\"nb\">E-Commerce\u003c/span>, Bildung und Industrie. Ich lebe in Würzburg.", "Ich suche eine neue Stelle im Bereich UX/UI oder Product Design.", "Lebenslauf ansehen", "Kontakt aufnehmen", "Print-on-Demand\u003cbr>Product Designer", "Wunddokumentation\u003cbr>Redesign, Nutzertests", "Geldtransfer-App\u003cbr>Lead Designer", "Alarm-App\u003cbr>Redesign", "Web3-Plattform\u003cbr>Hackathon gewonnen", "Eine Print-on-Demand-Plattform für Designerinnen und Designer in Kamerun. Sie laden ihr Design hoch, legen ihren Preis selbst fest und können schon ein einzelnes Stück bestellen.", "Rolle", "Product Designer", "Umfang", "Startseite, Design-Studio und Bestellablauf", "Jahr", "Website", "Ein Kunde will zehn T-Shirts, die Druckerei druckt aber erst ab fünfzig. Dann bleibt nur, den Auftrag abzulehnen oder Ware zu bezahlen, die vielleicht liegen bleibt. Bei AnyStyle gibt es keine Mindestmenge.", "Design-Studio", "Farbe, Druckseite, Größe und Preis stehen zusammen neben dem T-Shirt. Die Gesamtsumme ist immer sichtbar, und am Button für den Rückendruck steht gleich der Aufpreis.", "Startseite", "Die wichtigste Zielgruppe sind Wiederverkäufer, deshalb steht „Start selling“ vorne. Wer nur einen einzelnen Artikel für sich möchte, hat einen eigenen Button.", "Verdienstrechner", "Wiederverkäufer wollen vor allem wissen, was sie verdienen. Das können sie hier mit den echten Katalogpreisen ausrechnen, noch bevor sie sich registrieren.", "Bestellübersicht", "Die Pakete werden unter der Marke des Wiederverkäufers verschickt. Deshalb steht die Marke in der Bestellübersicht und lässt sich vor dem Bezahlen noch ändern.", "Mit dieser App dokumentieren Patientinnen und Patienten ihre Wunden selbst am Handy. Eine KI hilft beim Vermessen.", "Rolle", "Praktikum in UX/UI Design und Machine Learning", "Firma", "Zeitraum", "Okt. 2024 – März 2025", "Ergebnis", "Designsystem und Flows, an die Entwicklung übergeben", "Wundposition auswählen", "In der ersten Version mussten sich Patienten durch mehrere beschriftete Zeichnungen tippen, um die Stelle anzugeben. Ich habe daraus eine einzige Zeichnung gemacht, die man drehen, vergrößern und antippen kann. Alternativ gibt es eine Liste.", "Erste Version", "Meine Skizze", "Schmerzskala", "Eine Zahl von 1 bis 10 ist für sich allein schwer einzuordnen. Deshalb hat jede Stufe auch ein Gesicht, eine Farbe und eine kurze Beschreibung.", "Zum Ausprobieren den Regler bewegen", "Meine Skizze", "Fertiger Screen", "Curae stellt sich vor und begleitet durch die Dokumentation.", "Beschreibung", "Weitere Optionen erscheinen erst, wenn sie gebraucht werden. Medizinische Begriffe lassen sich nachschlagen.", "Bericht", "Alle Angaben auf einer Seite, die man als PDF speichern kann. Das Wundfoto habe ich unkenntlich gemacht.", "Nutzertests", "Zusammen mit einem erfahrenen Consultant habe ich die Interviews vorbereitet und fünf moderierte Remote-Tests mit einem Figma-Prototyp durchgeführt. Ausgewertet haben wir sie in Dovetail. Die Ergebnisse sind intern, deshalb zeige ich sie hier nicht.", "Ein digitales Wallet für Menschen im Ausland, die ihrer Familie in der Heimat Geld schicken.", "Rolle", "Lead UI/UX Designer, Gründungsteam", "Firma", "GLOM, Kamerun", "Zeitraum", "Feb. 2023 – Jan. 2024", "Umfang", "UX-Strategie, mobile App und Marke, mit Feedback von Nutzern", "Entwickler und ein Designer, den ich angeleitet habe", "Zwei Währungen", "Verschickt werden Dollar, bei der Familie kommen CFA-Francs an. Deshalb zeigt die App bei jeder Überweisung beide Beträge.", "Gebühren", "Vor dem Bestätigen sieht man den Betrag, die Gebühr, den Wechselkurs und was am Ende ankommt.", "Logo und Farben", "Das Logo ist ein X, das wie ein Mensch mit offenen Armen aussieht. Blau wirkt verlässlich, das Orange macht es freundlicher.", "Auszahlung", "Man wählt, wie die Familie das Geld bekommt: bar, per Mobile Money oder aufs Bankkonto.", "Fehlgeschlagene Überweisungen", "Wenn eine Überweisung fehlschlägt, gehen die Angaben nicht verloren. Man kann sie für eine neue Überweisung verwenden oder den Beleg herunterladen.", "Eine App, mit der man die Alarmsensoren in mehreren Wohnungen im Blick behält.", "Rolle", "UX/UI Design", "Art", "Mobile App", "Umfang", "Skizzen, Use-Case-Map, Designsystem, fertige Screens", "Meine ersten Skizzen. Das Alarmbanner aus der zweiten gibt es auch in der fertigen App.", "Wenn ein Alarm ausgelöst wird", "In der alten Version wurde bei einem Alarm nur ein kleines Symbol rot. Jetzt stehen alle ausgelösten Sensoren auf dem Startbildschirm. Zu jeder Farbe gibt es einen Text, damit man sich nicht allein auf die Farbe verlassen muss.", "Alles sicher", "Alarm an", "Erste Version bei Alarm", "Use-Case-Map mit Inhalten und Aktionen der einzelnen Screens.", "Eine Plattform, auf der mehrere Leute zusammen einen Solana-Validator besitzen können. Jedes NFT ist ein Anteil mit Stimmrecht.", "Rolle", "Lead UI Designer und Blockchain Developer, Gründungsteam", "Firma", "GLOM, Kamerun", "Zeitraum", "Okt. 2021 – Jan. 2023", "Smart Contracts in Rust, verbunden mit einem React-Frontend", "Erster Platz im Track „DAOs &amp; Governance“ beim Solana Sandstorm Hackathon", "Mit dem ingl-Team, Januar 2023. Dazu kamen Platz 2 in Decentralized Infra und Platz 3 in NFTxDeFi.", "Liste der Validatoren", "Die Kontoadresse eines Validators sagt den meisten wenig. Deshalb stehen Name, Bild und die wichtigsten Zahlen vorne.", "Abstimmungen", "Zu jedem Vorschlag sieht man den Status, die bisherigen Stimmen und wie viele nötig sind. Neben der Liste steht das eigene Stimmgewicht.", "Weitere Projekte", "Ein Onlineshop mit Merchandise für Entwickler. Ich habe ihn in Figma gestaltet und mit Next.js, Node.js und MongoDB entwickelt. Zu sehen ist er unter \u003ca href=\"https://dev-style.com/\">dev-style.com\u003c/a>.", "Eine Web-App für Online-Prüfungen. Ich habe sie 2021 für meine erste Bachelorarbeit gestaltet und entwickelt.", "Landingpage für ein Business-Event von Adaa für junge Menschen, 2025 in sechs afrikanischen Städten geplant.", "Landingpage einer Lern- und Jobplattform für junge Menschen in Côte d’Ivoire. Ein Projekt mit Adaa.", "Landingpage für einen Anbieter von beruflichen Zertifizierungen.", "Über mich", "Ich komme aus Kamerun und lebe in Würzburg. 2020 habe ich die App Adaa Learning gestaltet und in React Native entwickelt. Seitdem arbeite ich oft in beiden Rollen, als Designer und als Entwickler.", "Zurzeit gestalte ich bei nebumind Dashboards für Industriedaten (hier nicht gezeigt) und mache meinen Master in Künstlicher Intelligenz. Am meisten interessiert mich, wie man komplexe Daten und KI verständlich macht.", "UX/UI, User Flows, Prototyping, Designsysteme, Usability-Tests, Brand Design", "Sprachen", "Englisch (Muttersprache), Französisch (fließend), Deutsch (C1)", "Kontakt", "E-Mail kopieren", "Lebenslauf ansehen", "Schließen", "Schließen", "Hauptnavigation", "Sprache", "AnyStyle Studio: weißes T-Shirt mit ausgewähltem Logo in der gestrichelten Druckfläche, daneben Farbe, Druckseite, Größe und Preis", "Ganze Seite ansehen", "AnyStyle Startseite mit zwei Buttons: Start selling und I just want a personalised item", "Verdienstrechner mit Produkt, Verkaufspreis und Verkäufen pro Monat, geschätzte Marge 16.500 FCFA", "Bestellübersicht, Schritt drei von vier, mit Artikeln, Marke des Wiederverkäufers, Lieferadresse und Summe. Empfänger verdeckt.", "Erste Version: Zeichnung von zwei Beinen mit Beschriftungen für Oberschenkel, Kniebeuge, Unterschenkel und Fuß", "Vergrößern", "Bleistiftskizze des neuen Screens für die Wundposition", "Neuer Screen, auf dem das linke Knie in der Zeichnung markiert ist", "Vergrößern", "Bleistiftskizze der Schmerzskala mit Gesicht, Wort und Regler", "Onboarding-Screen mit der Begleiterin Curae", "Screen mit der Frage nach einer Entzündung und bebilderten Optionen", "Vergrößern", "Fertiger Wundbericht mit Position, Größe und Beschreibung. Foto unkenntlich gemacht.", "Xafpay Startbildschirm mit Guthaben in Dollar, Wechselkurs und letzten Überweisungen in beiden Währungen", "Zusammenfassung der Überweisung mit Betrag, Gebühren, Wechselkurs und ausgezahltem Betrag", "Onboarding-Screen mit Xafpay Logo und Illustration eines Mannes, der ein Sparschwein füllt", "Auswahl der Auszahlung: Bargeld, Mobile Money oder Bankkonto", "Screen einer fehlgeschlagenen Überweisung mit Betrag, Details, Button zum erneuten Verwenden und Beleg", "Vergrößern", "Handgezeichnete Wireframes von sechs Screens: Startbildschirm, Startbildschirm mit Alarm, neue Wohnung, Wohnungsdetails, neuer Raum und Sensorliste", "Zustand des Startbildschirms", "Erste Version des Startbildschirms bei Alarm: ein kleines rotes Sirenensymbol über Fotos von Räumen", "Use-Case-Map von der Anmeldung über Startseite und Navigation bis zu Sensoren und Räumen", "Liste aller Sensoren mit farbigem Status", "Details eines ausgelösten Sensors mit Verlauf", "Ganze Seite ansehen", "ingl Landingpage: Launch a fractionalized validator equivalently backed by profitable and redeemable NFTs", "Übersicht der Validatoren mit Suche und Button Register validator", "Liste der Vorschläge mit Status, Stimmen und nötigen Stimmen, daneben das eigene Stimmgewicht", "Ganze Seiten ansehen", "DevStyle Startseite auf Französisch mit einem Mann in grauem T-Shirt mit dem Aufdruck Will debug for food", "Mehr Screens ansehen", "eXam Übersicht mit den zuletzt erstellten Tests einer Lehrkraft", "Ganze Seite ansehen", "Adaa Summit Landingpage mit dem nächsten Event in Abidjan und weiteren Terminen in Dakar und Yaoundé", "Ganze Seite ansehen", "Champions Ivoire Landingpage: Boostez vos compétences professionnelles", "Ganze Seite ansehen", "Adaa Certif Landingpage mit Kurssuche und drei Top-Kursen", "Lebenslauf", "Lebenslauf von Ange Noubissie", "Vergrößerte Ansicht"]</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const DE=JSON.parse($('de').textContent);
+let lang='en';
+const L=(en,de)=>lang==='de'?de:en;
+const els=[...document.querySelectorAll('[data-t]')].map(e=>[e,e.innerHTML,DE[e.dataset.t]]);
+const ats=[...document.querySelectorAll('[data-a]')].flatMap(e=>e.dataset.a.split(' ').map(p=>{const i=p.lastIndexOf(':'),n=p.slice(0,i);return [e,n,e.getAttribute(n),DE[p.slice(i+1)]]}));
+const words={en:['no pain','barely noticeable pain','light pain','moderate pain','noticeable pain','distracting pain','strong pain','very strong pain','extreme pain','unbearable pain'],de:['kein Schmerz','kaum spürbarer Schmerz','leichter Schmerz','mäßiger Schmerz','spürbarer Schmerz','störender Schmerz','starker Schmerz','sehr starker Schmerz','extremer Schmerz','unerträglicher Schmerz']};
+const pain=$('pain'),setPain=()=>{const v=+pain.value;$('painimg').src='img/pain'+v+'.jpg';$('painimg').alt=L('VulnaCurae pain scale screen at level ','VulnaCurae Schmerzskala auf Stufe ')+v;$('painout').textContent=v+L(' of 10: ',' von 10: ')+words[lang][v-1];pain.setAttribute('aria-valuetext',$('painout').textContent)};
+pain.addEventListener('input',setPain);
+for(let i=1;i<11;i++)new Image().src='img/pain'+i+'.jpg';
+new Image().src='img/sas-alarm.jpg';
+let on=false;
+const sas=()=>{$('b-safe').setAttribute('aria-pressed',!on);$('b-alarm').setAttribute('aria-pressed',on);$('sasimg').src=on?'img/sas-alarm.jpg':'img/sas-home.jpg';$('sasimg').alt=on?L('Home screen with a red alarm and a list of triggered sensors','Startbildschirm mit rotem Alarm und einer Liste der ausgelösten Sensoren'):L('Home screen with all sensors active and a green sensor','Startbildschirm, alle Sensoren aktiv, grüner Sensor')};
+$('b-safe').onclick=()=>{on=false;sas()};$('b-alarm').onclick=()=>{on=true;sas()};
+const setLang=l=>{lang=l;document.documentElement.lang=l;for(const [e,en,de] of els)e.innerHTML=L(en,de);for(const [e,n,en,de] of ats)e.setAttribute(n,L(en,de));for(const b of document.querySelectorAll('[data-lang]'))b.setAttribute('aria-pressed',b.dataset.lang===l);setPain();sas();$('cvpdf').textContent=L('Download PDF','PDF herunterladen');$('cvpdf').href=L('/cv/Ange_Noubissie_CV.pdf','/cv/Ange_Noubissie_Lebenslauf.pdf');const u=new URL(location.href);l==='de'?u.searchParams.set('lang','de'):u.searchParams.delete('lang');history.replaceState(null,'',u)};
+for(const b of document.querySelectorAll('[data-lang]'))b.onclick=()=>setLang(b.dataset.lang);
+setPain();sas();
+$('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('angelonoubissie@gmail.com');b.textContent=L('Copied','Kopiert')}catch{b.textContent=L('Select the address to copy it','Adresse bitte markieren und kopieren')}setTimeout(()=>b.textContent=L('Copy email','E-Mail kopieren'),2200)};
+const d=$('zoom'),di=d.querySelector('img');
+const fit=(w,h)=>{const v=innerWidth-32;return h>w*1.05?(w>=900?Math.min(w,Math.max(v,720)):Math.min(w,v)):Math.min(w,Math.max(v,1000))};
+const open=i=>{const f=i.dataset.full;di.style.width='';di.alt=i.alt;di.onload=()=>di.style.width=fit(di.naturalWidth,di.naturalHeight)+'px';di.src=f||i.src;d.showModal();d.scrollTo(0,0)};
+const pics=[...document.querySelectorAll('main img')];
+const mark=()=>pics.forEach(i=>{const on=i.dataset.full||(i.naturalWidth&&fit(i.naturalWidth,i.naturalHeight)>i.clientWidth*1.12);i.toggleAttribute('data-zoom',!!on);if(on){i.tabIndex=0;i.setAttribute('role','button')}else{i.removeAttribute('tabindex');i.removeAttribute('role')}});
+for(const i of pics){i.addEventListener('load',mark);i.addEventListener('click',()=>i.hasAttribute('data-zoom')&&open(i));i.addEventListener('keydown',e=>{if(i.hasAttribute('data-zoom')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(i)}})}
+addEventListener('resize',mark);mark();
+d.addEventListener('click',()=>d.close());
+const cv=$('cv'),cf=cv.querySelector('iframe');
+for(const b of document.querySelectorAll('[data-cv]'))b.onclick=()=>{const u=L('/cv/en.html','/cv/de.html');if(cf.getAttribute('src')!==u)cf.src=u;cv.showModal()};
+cv.addEventListener('click',()=>cv.close());
+$('cvpdf').addEventListener('click',e=>e.stopPropagation());
+if(new URLSearchParams(location.search).get('lang')==='de')setLang('de');
+}
+</script>
+</body>
+</html>
